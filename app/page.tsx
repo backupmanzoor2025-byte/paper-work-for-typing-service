@@ -23,7 +23,7 @@ export default function HomePage() {
       <ServiceMarquee />
       <TrustStrip />
       <HomeAboutIntro />
-      <section id="major-services" className="section soft anchor-section"><div className="container center"><div className="eyebrow">What We Do</div><h2 className="title">Our Major Services</h2><p className="subtitle">Five service divisions for visa, government entity, document, translation and PRO/HR enquiries.</p><PaperWorkMajorServices /></div></section>
+      <section id="major-services" className="section soft anchor-section"><div className="container center"><div className="eyebrow">What We Do</div><h2 className="title">Our Major Services</h2><p className="subtitle">Visa, government entity, document, translation and PRO/HR enquiries.</p><PaperWorkMajorServices /></div></section>
       <PaperWorkBusinessSetup />
       <section id="services" className="section soft anchor-section"><div className="container center"><div className="eyebrow">More Ways We Can Help</div><h2 className="title">Services</h2><p className="subtitle">Explore additional service categories and contact the team to discuss your requirements.</p><PaperWorkAdditionalServices /></div></section>
       <ProcessSection />
