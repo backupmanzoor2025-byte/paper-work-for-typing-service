@@ -20,7 +20,7 @@ export function PaperWorkMajorServices() {
 
 export function PaperWorkBusinessSetup() {
   return <section className="section paper-work-business-setup">
-    <div className="container center"><div className="eyebrow">Business Setup</div><h2 className="title">Business Setup Services</h2><p className="subtitle">Discuss business setup options in the UAE and Saudi Arabia with the team.</p>
+    <div className="container center"><div className="eyebrow">Business Setup</div><h2 className="title">Business Setup Services</h2><p className="subtitle">Discuss business setup options in the UAE with the team.</p>
       <div className="cards paper-work-setup-cards">{businessSetupServices.map((service, index) => { const Icon = index === 1 ? Plane : BriefcaseBusiness; return <article className="card paper-work-setup-card" key={service}><span className="icon"><Icon size={22} /></span><h3>{service}</h3><p>Enquire about requirements and the next steps for your business setup request.</p><a className="link" href="#contact">Discuss this service <ArrowRight size={16} /></a></article>; })}</div>
     </div>
   </section>;

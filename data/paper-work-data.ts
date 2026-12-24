@@ -12,7 +12,7 @@ export const majorServiceDivisions = [
   { title: "Virtual PRO & HR", caption: "Remote PRO and HR support for document coordination and related administrative requirements.", items: [] },
 ] as const;
 
-export const businessSetupServices = ["Business Setup in UAE", "Business Setup in KSA", "Business Setup Free Zone in UAE"] as const;
+export const businessSetupServices = ["Business Setup in UAE", "Business Setup Free Zone in UAE"] as const;
 
 export const additionalServiceDivisions = [
   { title: "Tax and Auditing", items: ["Corporate Tax Services", "VAT Consultation Services", "Accounting Book Keeping Services", "ICV Certification", "ISO Certification", "Auditing Services"] },
