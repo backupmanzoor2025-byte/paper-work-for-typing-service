@@ -16,7 +16,6 @@ export const businessSetupServices = ["Business Setup in UAE", "Business Setup F
 
 export const additionalServiceDivisions = [
   { title: "Tax and Auditing", items: ["Corporate Tax Services", "VAT Consultation Services", "Accounting Book Keeping Services", "ICV Certification", "ISO Certification", "Auditing Services"] },
-  { title: "Intellectual Property Management Services", items: ["HACCP", "GMP", "Trade Mark Registration", "Copyright", "Patent Registration"] },
   { title: "Supporting Services", items: ["Import and Export Code", "Daman Insurance Renewal in Abu Dhabi", "ADNOC Registration and Prequalification", "Contractor Classification (DMT)", "CICPA, ADAC, Port Passes", "Check CICPA", "Medical Professionals & Facility Services", "Driving License", "Certificate Attestation"] },
   { title: "Travel Desk", items: ["UAE Tourist Visa / Visa Changing", "Air Tickets", "Umrah Package"] },
   { title: "Digital Marketing", items: ["Digital Marketing", "Social Media Marketing", "SEO", "Pay Per Click (Google Ads)", "Website Development", "Logo", "Business Card Printing", "Company Profile Design", "Printing Works", "Corporate Gifts", "Office Branding"] },

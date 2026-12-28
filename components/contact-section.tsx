@@ -9,5 +9,6 @@ export function ContactSection() {
       <article className="contact-card"><span className="contact-icon"><MapPin size={22} /></span><h3>Office</h3><p>Musaffah M32/2 Plot No. 83<br />Al Hayal 2 St.<br />Abu Dhabi UAE</p><a className="contact-link" href={location.map} target="_blank" rel="noreferrer">Get Directions</a></article>
     </div>
     <div className="paper-work-contact-details"><a href={officeTelephoneLink}><Phone size={16} /> Office: {officeTelephone}</a><a href={`mailto:${businessEmail}`}><Mail size={16} /> {businessEmail}</a></div>
+    <div className="paper-work-map-container"><iframe title="Google Maps location" src={"https://www.google.com/maps?q=24.35783,54.5159073&output=embed"} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /></div>
   </div></section>;
 }

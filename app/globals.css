@@ -134,7 +134,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .footer a { display: block; margin: 16px 0; }
 .footer .brand { color: white; }
 .footer h3 { line-height: 1.35; }
-.footer-tagline { display: inline-block; padding: 3px 0; color: #ffffff; background: transparent; }
+.footer-tagline { display: inline-block; padding: 3px 0; color: #ffffff; background: transparent; font-size: clamp(15px, 1.2vw, 17px); }
 .footer-tagline small { display: inline-block; margin-top: 6px; color: #D3951E; font-size: 11px; letter-spacing: .12em; }
 .footer-addresses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 .footer-address strong { display: block; color: #D3951E; font-size: 12px; letter-spacing: .14em; }
@@ -805,9 +805,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .paper-work-contact-details { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin-top: 30px; }
 .paper-work-contact-details a { display: inline-flex; align-items: center; gap: 8px; color: var(--navy); font-size: 14px; }
 .paper-work-contact-details a:hover { color: var(--gold-2); }
+.paper-work-map-container { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; max-width: 900px; min-width: 0; height: 350px; margin: 25px auto; overflow: hidden; border-radius: 16px; box-sizing: border-box; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+.paper-work-map-container iframe { position: absolute; inset: 0; display: block; flex: 1 1 auto; width: 100%; height: 100%; max-width: 100%; min-width: 0; border: 0; }
 .footer-map-link { display: inline-flex; align-items: center; gap: 7px; }
 @media (max-width: 980px) { .paper-work-item-grid, .paper-work-additional-division .paper-work-item-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .paper-work-setup-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 767px) { .brand-logo { width: 48px; height: 48px; max-width: 48px; } .brand-dark .brand-logo { width: 76px; height: 76px; max-width: 76px; } .nav .container { min-height: 68px; } .paper-work-item-grid, .paper-work-additional-division .paper-work-item-grid, .paper-work-setup-cards { grid-template-columns: 1fr; } .paper-work-division-heading { align-items: flex-start; } .paper-work-contact-details { align-items: flex-start; flex-direction: column; } }
+@media (max-width: 768px) { .paper-work-map-container { height: 300px; margin-inline: auto; } }
+@media (max-width: 480px) { .paper-work-map-container { height: 250px; margin-inline: auto; } }
 .government-agencies-arrow { position: absolute; z-index: 1; top: 50%; width: 36px; height: 42px; display: grid; place-items: center; padding: 0; border: 0; color: #e6e8eb; background: transparent; cursor: pointer; transform: translateY(-50%); transition: color .2s; }
 .government-agencies-arrow:hover, .government-agencies-arrow:focus-visible { color: #243858; outline: none; }
 .government-agencies-arrow.is-previous { left: 0; }
